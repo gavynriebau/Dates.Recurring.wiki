@@ -1,0 +1,1 @@
+Out of curiosity, Why reinventing the wheels? I naively went to look at the code and my first reaction was L(MFA)OL! U're not trying to reinvent the wheel, r ya?; for any environmental organization to claim sole responsibility for any kind of victory is insane, because everybody attacks these problems as a group.
