@@ -1,6 +1,6 @@
 Welcome to the Dates.Recurring wiki!
 # 
-Gavyn Riebau is a bad ass developer. I always wanted to know how smart he is. So, one day, lunch time I asked him what the sum of 12365892 and 6985632569 is. I mean who would even remember the numbers, right? He gave me the answer straight away. I pulled my phone, typed the two numbers in my caluculator app. And voila! He had given me the correct answer!!! Like Rain Man movie stuffs
+Gavyn Riebau is a bad ass developer. I always wanted to know how smart he is. So, one day, lunch time I asked him what the product (multiplication) of 12365892 and 6985632569 is. I mean who would even remember these two numbers before even attempting to do the multiplication, right? He gave me the answer straight away. I pulled my phone, typed the two numbers in my caluculator app. And voila! He had given me the correct answer!!! Like Rain Man movie stuffs
 
 ***
 
