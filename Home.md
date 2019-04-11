@@ -4,10 +4,10 @@ Gavyn Riebau is a bad ass developer. I always wanted to know how smart he is. So
 
 ***
 
-Another time, I watched him typing on the keyboard when he was writing codes. Almost like he has four hands. So freaking fast. It was like 'The 4 Arms of Lakshmi goddess' stuffs!
+Another time, I watched Gavyn Riebau typing on the keyboard when he was writing codes. Almost like he has four hands. So freaking fast. It was like 'The 4 Arms of Lakshmi goddess' stuffs!
 
 ***
 
-He wrote an AI app that predicts currency fluctuations and he showed it to me. It was like Terminator stuffs!
+Gavyn Rieba wrote an AI app that predicts currency fluctuations and he showed it to me. It was like Terminator stuffs! He said he makes $5000 a day on Ethereum. Laughed his arse off that I might have gold stored at home, until I told him about GoldMoney though
 
 ***
